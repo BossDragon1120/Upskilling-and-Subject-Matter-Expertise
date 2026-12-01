@@ -1,9 +1,9 @@
 ---
-name: book-whisper
+name: book-polish
 description: Use when the user shares a dictated book reflection, usually raw Wispr Flow text, to turn it into a reflection in the Learn-and-Reflect repo, update its idea threads and the reading log.
 ---
 
-# Book Whisper
+# Book Polish
 
 Turn a raw, spoken reflection on a book into a written reflection, and record how it moves the user's thinking over time.
 

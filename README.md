@@ -11,8 +11,8 @@ This repo combines what used to be *Upskilling & Subject Matter Expertise* and *
 | 🎓 **Courses** | `courses/<course>/NN-<module>.md` | My notes per module | As I take them |
 | 🧑‍🤝‍🧑 **Meetups** | `meetups/YYYY-MM-DD-<event>.md` | My notes from the event | As I go |
 | 🔎 **Research** | `research/<ai\|tech\|business>/<slug>.md` | A deep dive, often from the [`topic-deep-dive-brief`](skills/topic-deep-dive-brief/SKILL.md) skill | When a topic matters |
-| 📖 **Books** | `books/YYYY-MM-<book>/` | Margin notes, dictated with Wispr Flow, then [`book-whisper`](skills/book-whisper/SKILL.md) | One a month |
-| 🎧 **Podcasts** | `podcasts/<show>/YYYY-MM-DD-<episode>.md` | Notes, dictated, then [`podcast-whisper`](skills/podcast-whisper/SKILL.md) | One M&A Science episode a day |
+| 📖 **Books** | `books/YYYY-MM-<book>/` | Margin notes, dictated with Wispr Flow, then [`book-polish`](skills/book-polish/SKILL.md) | One a month |
+| 🎧 **Podcasts** | `podcasts/<show>/YYYY-MM-DD-<episode>.md` | Notes, dictated, then [`podcast-polish`](skills/podcast-polish/SKILL.md) | One M&A Science episode a day |
 | 🔤 **Glossary** | `glossary/<term>.md` | One term per file, in plain language | Ongoing |
 
 Across all of them:
@@ -28,7 +28,7 @@ threads/                 one file per recurring idea
 agent-ideas.md           backlog of agent ideas
 reading-log.md  listening-log.md
 templates/               one template per note type
-skills/                  topic-deep-dive-brief, book-whisper, podcast-whisper
+skills/                  topic-deep-dive-brief, book-polish, podcast-polish
 .claude-plugin/          plugin manifest, so the skills install from this repo
 ```
 

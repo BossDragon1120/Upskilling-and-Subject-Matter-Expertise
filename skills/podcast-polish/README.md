@@ -1,4 +1,4 @@
-# Podcast Whisper
+# Podcast Polish
 
 **What it does:** turns a quick spoken reflection on a podcast episode (usually M&A Science) into an episode note, and captures the agent ideas it suggests.
 
