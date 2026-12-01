@@ -31,9 +31,10 @@ The hard part is honesty about authorship. A brief is Claude's research; the not
 
 4. **Pick the folder by the main subject.** `ai`, `tech` or `business`. M&A topics go in `business` with `subject: m&a` in the header.
 
-5. **Commit** with the message `Research: <Topic> (<YYYY-MM-DD>)`.
+5. **Capture agent ideas** with the `agent-idea-capture` skill: any manual, slow or judgment-heavy work Dana or the source describes becomes a candidate agent, logged in `agent-ideas.md` and listed in the note's "Agent ideas" section. Skip it if nothing qualifies.
+6. **Commit** with the message `Research: <Topic> (<YYYY-MM-DD>)`.
 
-6. **Reply** with: Dana's take as written (so she can correct it), the teachable moments, and any numbers you dropped for lack of a source. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it.
+7. **Reply** with: Dana's take as written (so she can correct it), the teachable moments, any numbers you dropped for lack of a source, and any agent ideas you logged. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it.
 
 ## Example
 Brief: *"Custom AI chips: hyperscalers designing their own silicon…"* Dana's take: *"didn't realize google's been doing TPUs for 10 years, makes nvidia's lead feel less permanent. people think chips are only nvidia."*

@@ -20,6 +20,9 @@ video: none                # none | idea | scripted | posted   (updated by Littl
 <!-- Before → after. Link earlier books or threads this builds on or contradicts. -->
 ## How I'll use it
 <!-- At work, in integrations, in the things I build. -->
+## Agent ideas
+<!-- Captured with agent-idea-capture and logged in agent-ideas.md. One line each: **agent**: pain → inputs → output -->
+
 ## Connections
 - Threads: [[threads/leadership]]
 - Earlier books:

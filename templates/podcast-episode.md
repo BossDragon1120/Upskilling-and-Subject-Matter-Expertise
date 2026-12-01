@@ -21,8 +21,7 @@ video: none                   # none | idea | scripted | posted   (updated by Li
 - …
 
 ## Agent ideas
-<!-- Anything the guest described as manual, repetitive, slow or full of judgment calls. One bullet per idea. -->
-- **Pain:** … → **Agent:** … (inputs → output) — **Who uses it:** …
+<!-- Captured with agent-idea-capture and logged in agent-ideas.md. One line each: **agent**: pain → inputs → output -->
 
 ## Where I agree / push back
 ## Connections

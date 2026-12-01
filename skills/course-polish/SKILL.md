@@ -35,9 +35,10 @@ The note is Dana's understanding of the course, not a copy of it. That matters f
 
 5. **Update the course index.** Add or update this module's line in `courses/<course>/README.md`: number, title, link to the note, status.
 
-6. **Commit** with the message `Course: <Course name> M<NN> <module title>`.
+6. **Capture agent ideas** with the `agent-idea-capture` skill: any manual, slow or judgment-heavy work Dana or the source describes becomes a candidate agent, logged in `agent-ideas.md` and listed in the note's "Agent ideas" section. Skip it if nothing qualifies.
+7. **Commit** with the message `Course: <Course name> M<NN> <module title>`.
 
-7. **Reply** with: the "In my own words" paragraph, the teachable moments, any questions or possible errors you flagged, and the glossary terms you added. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it to shortlist video ideas with hooks.
+8. **Reply** with: the "In my own words" paragraph, the teachable moments, any questions or possible errors you flagged, the glossary terms you added, and any agent ideas you logged. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it to shortlist video ideas with hooks.
 
 ## Example
 
