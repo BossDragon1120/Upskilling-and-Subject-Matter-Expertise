@@ -1,4 +1,4 @@
-# Book Whisper
+# Book Polish
 
 **What it does:** turns a raw, spoken reflection on a book (usually dictated with Wispr Flow straight from my margin notes) into a written reflection, then records how the book moves my thinking over time.
 
