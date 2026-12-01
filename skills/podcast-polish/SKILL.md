@@ -21,4 +21,4 @@ Turn a quick spoken reflection on a podcast episode into an episode note, and ca
 4. **Update threads.** Add a dated entry to each related `threads/<theme>.md`, never rewriting earlier entries.
 5. **Update `listening-log.md`.**
 6. **Commit** with the message `Podcast: <Episode title> (<date>)`.
-7. **Reply** with the agent ideas you added and the threads you touched.
+7. **Reply** with the agent ideas you added and the threads you touched. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it to shortlist video ideas with hooks.
