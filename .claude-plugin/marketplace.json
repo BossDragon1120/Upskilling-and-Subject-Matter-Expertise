@@ -1,13 +1,13 @@
 {
-  "name": "upskilling",
+  "name": "learn-and-reflect",
   "owner": {
     "name": "BossDragon1120"
   },
   "plugins": [
     {
-      "name": "upskilling",
+      "name": "learn-and-reflect",
       "source": "./",
-      "description": "Deep-dive briefs and learning skills for AI, tech and business."
+      "description": "Deep-dive briefs, book-whisper and podcast-whisper: learning and reflection skills for AI, tech, business and M&A."
     }
   ]
 }

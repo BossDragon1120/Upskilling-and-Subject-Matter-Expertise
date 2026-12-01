@@ -1,12 +1,12 @@
 ---
 title: "Module 2: Reflection pattern"
-type: course-module        # course-module | topic | term
-subject: ai                # ai | tech | business
+type: course-module        # course-module | research | term | meetup | reflection | episode
+subject: ai                # ai | tech | business | m&a
 course: agentic-ai         # folder name under courses/ (course modules only)
 source: "Course name — https://link"
 date: 2026-11-24
 status: draft              # draft | done
-video: none                # none | idea | scripted | posted   (updated by Little Panda)
+video: none                # none | idea | scripted | posted   (updated by Little Panda Studio)
 ---
 
 # Module 2: Reflection pattern

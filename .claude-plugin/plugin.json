@@ -1,11 +1,11 @@
 {
-  "name": "upskilling",
-  "description": "Skills for learning in public: researched deep-dive briefs on AI, tech and business topics, feeding course and topic notes.",
-  "version": "0.1.0",
+  "name": "learn-and-reflect",
+  "description": "Skills for learning in public: researched deep-dive briefs, and turning dictated book and podcast reflections into notes, idea threads and agent ideas.",
+  "version": "0.2.0",
   "author": {
     "name": "BossDragon1120"
   },
-  "repository": "https://github.com/BossDragon1120/Upskilling-and-Subject-Matter-Expertise",
+  "repository": "https://github.com/BossDragon1120/Learn-and-Reflect",
   "license": "MIT",
-  "keywords": ["learning", "research", "deep-dive", "ai", "tech", "business"]
+  "keywords": ["learning", "research", "deep-dive", "books", "podcasts", "m&a", "ai", "tech", "business"]
 }

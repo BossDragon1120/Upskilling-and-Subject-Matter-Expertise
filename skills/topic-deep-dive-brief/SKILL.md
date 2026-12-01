@@ -62,7 +62,7 @@ Use these sections in this order. Approximate lengths keep it within 5–10 page
 - Build the brief as a Docs artifact (create the doc with the section headings first, then fill each section as research comes in). Use a Word/PDF file only if Dana asks for that format.
 - Title: "[Topic] — Deep-Dive Brief (Month YYYY)".
 - Use tables for numbers, startups, people, and events; prose for analysis.
-- Afterwards, offer to save a short topic note in `topics/<ai|tech|business>/<slug>.md` from `templates/` (`type: topic`, `status: draft`), so the ideas can feed Little Panda Education.
+- Afterwards, offer to save a short topic note in `research/<ai|tech|business>/<slug>.md` from `templates/` (`type: research`, `status: draft`), so the ideas can feed Little Panda Studio.
 
 ## 5. Check before delivering
 - Every stat has a source and date; arithmetic is checked.
