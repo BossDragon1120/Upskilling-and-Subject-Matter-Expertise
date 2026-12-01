@@ -1,0 +1,13 @@
+name: validate
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # The checker lives only in Dana-OS, so every repo uses the same rules.
+      - run: curl -fsSL https://raw.githubusercontent.com/BossDragon1120/Dana-OS/main/scripts/validate.py -o "$RUNNER_TEMP/validate.py"
+      - run: python "$RUNNER_TEMP/validate.py" .
