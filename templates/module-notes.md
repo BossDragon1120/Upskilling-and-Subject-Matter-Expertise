@@ -18,11 +18,11 @@ video: none                # none | idea | scripted | posted   (updated by Littl
 A short explanation, written as if to a smart friend.
 
 ## Teachable moments
-<!-- Each bullet = one possible 60–90 s video. Little Panda reads this section. -->
+<!-- Each bullet = one possible 60–90 s video. Little Panda Studio reads this section. -->
 - **Hook:** … — **Idea:** …
 
 ## Terms
-<!-- Each term can become its own glossary/<term>.md and an AI Vocab video. -->
+<!-- Each new term also gets its own glossary/<term>.md. -->
 - **term**: one-line definition
 
 ## Questions I still have
@@ -30,3 +30,10 @@ A short explanation, written as if to a smart friend.
 
 ## Sources
 - …
+
+---
+<details><summary>Raw notes</summary>
+
+(paste the original notes or dictation here, unedited)
+
+</details>

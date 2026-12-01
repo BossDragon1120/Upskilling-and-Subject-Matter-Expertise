@@ -23,7 +23,7 @@ Turn a raw, spoken reflection on a book into a written reflection, and record ho
 4. **Update threads.** For each theme the reflection touches, add a dated entry to `threads/<theme>.md` (create it from `templates/thread.md` if it's new). Revise "Where I stand now" only if this book moved it. Never rewrite earlier entries.
 5. **Update `reading-log.md`.** Add or update the book's row.
 6. **Commit** with the message `Reflection: <Book Title> (<YYYY-MM>)`.
-7. **Reply** with the reflection's "What changed in my thinking" section, the threads you updated, and a question if anything in the dictation was ambiguous.
+7. **Reply** with the reflection's "What changed in my thinking" section, the threads you updated, and a question if anything in the dictation was ambiguous. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it to shortlist video ideas with hooks.
 
 ## Rules
 - Never put words in the user's mouth. If something is unclear, flag it; don't fill in the gap.

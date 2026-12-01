@@ -8,9 +8,9 @@ This repo combines what used to be *Upskilling & Subject Matter Expertise* and *
 
 | Type | Folder | How it gets here | Rhythm |
 |---|---|---|---|
-| 🎓 **Courses** | `courses/<course>/NN-<module>.md` | My notes per module | As I take them |
-| 🧑‍🤝‍🧑 **Meetups** | `meetups/YYYY-MM-DD-<event>.md` | My notes from the event | As I go |
-| 🔎 **Research** | `research/<ai\|tech\|business>/<slug>.md` | A deep dive, often from the [`topic-deep-dive-brief`](skills/topic-deep-dive-brief/SKILL.md) skill | When a topic matters |
+| 🎓 **Courses** | `courses/<course>/NN-<module>.md` | My notes, then [`course-polish`](skills/course-polish/SKILL.md) | As I take them |
+| 🧑‍🤝‍🧑 **Meetups** | `meetups/YYYY-MM-DD-<event>.md` | My notes, then [`meetup-polish`](skills/meetup-polish/SKILL.md) | As I go |
+| 🔎 **Research** | `research/<ai\|tech\|business>/<slug>.md` | A [`topic-deep-dive-brief`](skills/topic-deep-dive-brief/SKILL.md), then my take with [`research-polish`](skills/research-polish/SKILL.md) | When a topic matters |
 | 📖 **Books** | `books/YYYY-MM-<book>/` | Margin notes, dictated with Wispr Flow, then [`book-polish`](skills/book-polish/SKILL.md) | One a month |
 | 🎧 **Podcasts** | `podcasts/<show>/YYYY-MM-DD-<episode>.md` | Notes, dictated, then [`podcast-polish`](skills/podcast-polish/SKILL.md) | One M&A Science episode a day |
 | 🔤 **Glossary** | `glossary/<term>.md` | One term per file, in plain language | Ongoing |
@@ -28,7 +28,7 @@ threads/                 one file per recurring idea
 agent-ideas.md           backlog of agent ideas
 reading-log.md  listening-log.md
 templates/               one template per note type
-skills/                  topic-deep-dive-brief, book-polish, podcast-polish
+skills/                  one polish skill per note type, plus topic-deep-dive-brief
 .claude-plugin/          plugin manifest, so the skills install from this repo
 ```
 
@@ -49,10 +49,10 @@ These notes feed **[Little Panda Studio](https://github.com/BossDragon1120/Littl
  this repo                                        Little Panda Studio
  ─────────                                        ───────────────────
  any note marked status: done
-   └─ "## Teachable moments" ─▶ learning-notes-intake (agent) ─▶ script + video skills ─▶ episodes/
+   └─ "## Teachable moments" ─▶ topic-picker (agent) ─▶ shortlist + hooks ─▶ I choose ─▶ video skill ─▶ episodes/
 ```
 
-- The intake agent only picks up notes marked **`status: done`** whose `video` is `none` or `idea`.
+- The topic-picker agent only reads notes marked **`status: done`** whose `video` is `none` or `idea`. It suggests; I choose what gets made.
 - Each bullet under **`## Teachable moments`** is one possible video.
 - After a video is made, the note's `video` field moves to `scripted`, then `posted`, so nothing gets made twice.
 

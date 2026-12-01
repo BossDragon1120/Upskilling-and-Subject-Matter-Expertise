@@ -28,3 +28,10 @@ A short explanation, written as if to a smart friend.
 ## Follow-ups
 <!-- Things to read, try or build. No private details about people I met. -->
 - …
+
+---
+<details><summary>Raw notes</summary>
+
+(paste the original notes or dictation here, unedited)
+
+</details>
