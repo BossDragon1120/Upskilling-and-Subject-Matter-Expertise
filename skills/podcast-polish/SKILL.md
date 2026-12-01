@@ -15,9 +15,8 @@ Turn a quick spoken reflection on a podcast episode into an episode note, and ca
 1. **Get the episode facts** (title, guest, role, company, URL) from the episode page, not from memory.
 2. **Write the note** at `podcasts/<show>/<today>-<episode-slug>.md` from `templates/podcast-episode.md`. Put the raw dictation, unedited, in the collapsed "Raw dictation" block.
    - Use the user's ideas and voice; fix speech-to-text errors and cut repetition. Don't add opinions they didn't express.
-   - **Agent ideas:** turn each pain the user mentions, plus any manual, repetitive or judgment-heavy task the guest described that the user reacted to, into a bullet in this form: pain → agent (inputs → output) → who uses it. Mark ideas that come from you rather than the user with *(suggested)*.
    - Paraphrase the episode. Quote at most once, under 15 words.
-3. **Update `agent-ideas.md`.** Add one row per new idea, status 💡, with a link back to the note. If an idea is already there, add this episode as another source instead of adding a duplicate row.
+3. **Capture agent ideas** with the `agent-idea-capture` skill: practitioners describe manual, slow or judgment-heavy work all the time, and this is where most ideas come from. It fills the note's "Agent ideas" section and logs new ideas in `agent-ideas.md` without duplicates.
 4. **Update threads.** Add a dated entry to each related `threads/<theme>.md`, never rewriting earlier entries.
 5. **Update `listening-log.md`.**
 6. **Commit** with the message `Podcast: <Episode title> (<date>)`.

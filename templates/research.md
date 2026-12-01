@@ -28,6 +28,9 @@ video: none                 # none | idea | scripted | posted   (updated by Litt
 <!-- Each bullet = one possible 60–90 s video. Little Panda Studio reads this section. -->
 - **Hook:** … — **Idea:** …
 
+## Agent ideas
+<!-- Captured with agent-idea-capture and logged in agent-ideas.md. One line each: **agent**: pain → inputs → output -->
+
 ## Open questions
 - …
 

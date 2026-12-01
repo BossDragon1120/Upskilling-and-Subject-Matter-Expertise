@@ -25,6 +25,9 @@ A short explanation, written as if to a smart friend.
 <!-- Each bullet = one possible 60–90 s video. Little Panda Studio reads this section. -->
 - **Hook:** … — **Idea:** …
 
+## Agent ideas
+<!-- Captured with agent-idea-capture and logged in agent-ideas.md. One line each: **agent**: pain → inputs → output -->
+
 ## Follow-ups
 <!-- Things to read, try or build. No private details about people I met. -->
 - …

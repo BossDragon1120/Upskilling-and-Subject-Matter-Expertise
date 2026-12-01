@@ -25,6 +25,9 @@ A short explanation, written as if to a smart friend.
 <!-- Each new term also gets its own glossary/<term>.md. -->
 - **term**: one-line definition
 
+## Agent ideas
+<!-- Captured with agent-idea-capture and logged in agent-ideas.md. One line each: **agent**: pain → inputs → output -->
+
 ## Questions I still have
 - …
 

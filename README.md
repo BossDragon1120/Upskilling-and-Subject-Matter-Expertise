@@ -17,7 +17,7 @@ This repo combines what used to be *Upskilling & Subject Matter Expertise* and *
 
 Across all of them:
 - **`threads/<theme>.md`** follows one idea across many sources, with dated entries that are never rewritten. That's the record of how my thinking changes.
-- **[`agent-ideas.md`](agent-ideas.md)** is the backlog of M&A and integration agents, each linked to the book or episode it came from.
+- **[`agent-ideas.md`](agent-ideas.md)** is the backlog of agents worth building, in any area (M&A, content, learning, productivity, business ops). Every polish skill feeds it through the [`agent-idea-capture`](skills/agent-idea-capture/SKILL.md) skill, and each idea links to the note it came from.
 - **[`reading-log.md`](reading-log.md)** and **[`listening-log.md`](listening-log.md)** keep one row per book and per episode.
 
 ## Layout
@@ -28,7 +28,7 @@ threads/                 one file per recurring idea
 agent-ideas.md           backlog of agent ideas
 reading-log.md  listening-log.md
 templates/               one template per note type
-skills/                  one polish skill per note type, plus topic-deep-dive-brief
+skills/                  one polish skill per note type, agent-idea-capture, topic-deep-dive-brief
 .claude-plugin/          plugin manifest, so the skills install from this repo
 ```
 

@@ -28,9 +28,10 @@ Meetup notes are the most likely notes to leak something they shouldn't. People 
    - **Teachable moments:** 1–3 bullets as `**Hook:** … — **Idea:** …`. A rough hook is fine; `tiktok-hook` sharpens it later.
    - **Follow-ups:** things to read, try or build. Not people to contact: those belong in Dana's LinkedIn, not a public repo.
 
-4. **Commit** with the message `Meetup: <Event name> (<YYYY-MM-DD>)`.
+4. **Capture agent ideas** with the `agent-idea-capture` skill: any manual, slow or judgment-heavy work Dana or the source describes becomes a candidate agent, logged in `agent-ideas.md` and listed in the note's "Agent ideas" section. Skip it if nothing qualifies.
+5. **Commit** with the message `Meetup: <Event name> (<YYYY-MM-DD>)`.
 
-5. **Reply** with: the key ideas, the teachable moments, anything you left out for privacy (say what kind of detail, not the detail), and any facts you couldn't verify. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it.
+6. **Reply** with: the key ideas, the teachable moments, anything you left out for privacy (say what kind of detail, not the detail), any facts you couldn't verify, and any agent ideas you logged. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it.
 
 ## What stays out, and why
 | Leave out | Because |
