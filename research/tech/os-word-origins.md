@@ -4,8 +4,8 @@ type: research
 subject: tech               # ai | tech | business | m&a
 brief: ""                   # researched in chat on 2026-11-30; sources below
 date: 2026-11-30
-status: draft               # draft | done
-video: none                 # none | idea | scripted | posted   (updated by Little Panda Studio)
+status: done                # draft | done
+video: idea                 # none | idea | scripted | posted   (updated by Little Panda Studio)
 ---
 
 # Where operating-system words come from
@@ -31,6 +31,7 @@ video: none                 # none | idea | scripted | posted   (updated by Litt
 
 ## My take
 <!-- My words only. Two questions to answer: What surprised you? What do you think it means, for you or for the people you'd teach? -->
+The spelling and the meaning of "daemon" surprised me most. I'd assumed it would just be called a scheduled task, and I had no idea what the word meant, so learning the background was really useful.
 
 ## Teachable moments
 <!-- Each bullet = one possible 60–90 s video. Little Panda Studio reads this section. -->
@@ -58,6 +59,6 @@ video: none                 # none | idea | scripted | posted   (updated by Litt
 ---
 <details><summary>Raw take</summary>
 
-(paste my dictation or comments here, unedited)
+The spelling and meeting is what surprised me. I figured it would just be called a scheduled task, and I really had no idea what it meant, so that was a really good background.
 
 </details>
