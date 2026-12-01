@@ -5,7 +5,7 @@ subject: tech               # ai | tech | business | m&a
 brief: ""                   # researched in chat on 2026-11-30; sources below
 date: 2026-11-30
 status: done                # draft | done
-video: idea                 # none | idea | scripted | posted   (updated by Little Panda Studio)
+video: scripted             # none | idea | scripted | posted   (updated by Little Panda Studio)
 ---
 
 # Where operating-system words come from
@@ -16,10 +16,11 @@ video: idea                 # none | idea | scripted | posted   (updated by Litt
 - **Daemon:** coined by Fernando Corbató's group at MIT's Project MAC in 1963, inspired by Maxwell's demon, an imaginary helper from 19th-century physics that sorts molecules and works tirelessly in the background. That's exactly what a daemon does: a program that runs in the background without being asked.
 - **Daemon isn't evil.** It's an older spelling of "demon" from the Greek *daimon*, a guiding spirit, neither good nor bad. The popular acronym "Disk And Execution MONitor" came later; Corbató said it was new to him.
 - **Pronunciation:** people say both "DEE-mun" and "DAY-mun".
+- **Daemons you can name:** cron runs tasks on a schedule, sshd waits for incoming remote (SSH) connections, and syslogd keeps the system log. A process name ending in "d" traditionally marks it as a daemon. Corbató had trained as a physicist, and Maxwell's demon sorted molecules of different speeds between two chambers.
 - **Kernel** comes from Old English *cyrnel*, "little seed", a diminutive of *corn* (grain). An operating system was pictured as a nut: the kernel is the core that everything grows from, and the **shell** is the outer layer people touch.
 - **Shell** was coined by Louis Pouzin at MIT around 1964–65, in a paper on how the Multics command language should work. Glenda Schroeder built the first Multics shell from his design; it's the ancestor of the Unix shell still used today.
 - **Cron**, the classic scheduled-task daemon, is named for the Greek *chronos*, time. Ken Thompson is reported to have confirmed this in a private message to Brian Kernighan. It shipped with Version 7 Unix in 1979.
-- **Git** (the "Git" in GitHub) was written by Linus Torvalds in April 2005 after the Linux project lost free use of its previous tool. "Git" is mild British slang for an unpleasant or silly person; Torvalds joked that he names all his projects after himself, "first Linux, now git".
+- **Git** (the "Git" in GitHub) is version control: it keeps track of changes to a project's files. Linus Torvalds, the creator of Linux, wrote it in April 2005 after the Linux project lost free use of its previous tool (BitKeeper). "Git" is mild British slang for an unpleasant or silly person; Torvalds joked that he names all his projects after himself, "first Linux, now git".
 
 ## Key numbers
 | Number | What it measures | Source | As of |
@@ -54,6 +55,8 @@ The spelling and the meaning of "daemon" surprised me most. I'd assumed it would
 - Louis Pouzin, [The Origin of the Shell](https://multicians.org/shell.html) (Multicians, 2000)
 - Kernel etymology: [Wiktionary](https://en.wiktionary.org/wiki/kernel); the nut metaphor: [The operating system nut metaphor](https://www.jdebp.uk/FGA/operating-system-nut-metaphor.html)
 - Cron: [TUHS mailing list, "etymology of cron"](https://www.tuhs.org/pipermail/tuhs/2015-December/007971.html) (2015)
+- Daemon names and the "d" convention: [Wikipedia: Daemon (computing)](https://en.wikipedia.org/wiki/Daemon_(computing))
+- Git as version control: [Version Control with Git (O'Reilly)](https://www.oreilly.com/library/view/version-control-with/9780596158187/ch01s05.html); Torvalds as Linux creator: [InfoWorld](https://www.infoworld.com/article/2669670/after-controversy--torvalds-begins-work-on--git-.html) (2005)
 - Git: [Computerworld, "After controversy, Torvalds begins work on git"](https://www.computerworld.com/article/2810180/after-controversy--torvalds-begins-work-on--git-.html) (2005); Torvalds on the Git mailing list (2006)
 
 ---
