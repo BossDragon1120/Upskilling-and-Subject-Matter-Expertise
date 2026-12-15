@@ -1,8 +1,8 @@
-# 📚 Learn and Reflect
+# 📚 Field Notes
 
 Everything I learn and how my thinking changes, in one place: **courses, meetups, research, books and podcasts**, organized by content type. Writing it down is how I learn, and teaching it is how I find out whether I really understand it.
 
-This repo combines what used to be *Upskilling & Subject Matter Expertise* and *Book & Podcast Whispers*. Both histories are kept.
+Part of my portfolio, alongside [Little Panda Studio](https://github.com/BossDragon1120/Little-Panda-Studio), [Deal-Decoded](https://github.com/BossDragon1120/Deal-Decoded), [Applied-AI](https://github.com/BossDragon1120/Applied-AI) and [wearabout](https://github.com/BossDragon1120/wearabout). This repo was called *Learn and Reflect* (and before that *Upskilling & Subject Matter Expertise*), and it absorbed *Book & Podcast Whispers*. All histories are kept.
 
 ## Content types
 
@@ -49,10 +49,10 @@ These notes feed **[Little Panda Studio](https://github.com/BossDragon1120/Littl
  this repo                                        Little Panda Studio
  ─────────                                        ───────────────────
  any note marked status: done
-   └─ "## Teachable moments" ─▶ topic-picker (agent) ─▶ shortlist + hooks ─▶ I choose ─▶ video skill ─▶ episodes/
+   └─ "## Teachable moments" ─▶ I choose ─▶ video-producer (agent) ─▶ hooks + video skill ─▶ episodes/
 ```
 
-- The topic-picker agent only reads notes marked **`status: done`** whose `video` is `none` or `idea`. It suggests; I choose what gets made.
+- Only notes marked **`status: done`** whose `video` is `none` or `idea` are candidates. I choose what gets made.
 - Each bullet under **`## Teachable moments`** is one possible video.
 - After a video is made, the note's `video` field moves to `scripted`, then `posted`, so nothing gets made twice.
 
@@ -64,8 +64,8 @@ These notes feed **[Little Panda Studio](https://github.com/BossDragon1120/Littl
 
 ## Install the skills in Claude Code
 ```
-/plugin marketplace add BossDragon1120/Learn-and-Reflect
-/plugin install learn-and-reflect@learn-and-reflect
+/plugin marketplace add BossDragon1120/Field-Notes
+/plugin install field-notes@field-notes
 ```
 
 Templates for new skills and agents, and the checker, live in [Dana-OS](https://github.com/BossDragon1120/Dana-OS).

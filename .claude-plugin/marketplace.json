@@ -1,11 +1,11 @@
 {
-  "name": "learn-and-reflect",
+  "name": "field-notes",
   "owner": {
     "name": "BossDragon1120"
   },
   "plugins": [
     {
-      "name": "learn-and-reflect",
+      "name": "field-notes",
       "source": "./",
       "description": "Deep-dive briefs and a polish skill per note type (course, meetup, research, book, podcast), plus agent-idea capture: learning and reflection skills for AI, tech, business and M&A."
     }

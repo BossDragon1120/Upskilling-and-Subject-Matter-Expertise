@@ -1,6 +1,6 @@
 ---
 name: research-polish
-description: Use after a deep dive or research session (often a topic-deep-dive-brief doc) when Dana wants to keep what she learned, adds her own take, or says "save this to my research notes". Turns the research plus her reactions into a short research note in the Learn-and-Reflect repo that keeps her view separate from the source material, carries sourced numbers forward, and drafts teachable moments for TikTok.
+description: Use after a deep dive or research session (often a topic-deep-dive-brief doc) when Dana wants to keep what she learned, adds her own take, or says "save this to my research notes". Turns the research plus her reactions into a short research note in the Field-Notes repo that keeps her view separate from the source material, carries sourced numbers forward, and drafts teachable moments for TikTok.
 ---
 
 # Research Polish
@@ -34,7 +34,7 @@ The hard part is honesty about authorship. A brief is Claude's research; the not
 5. **Capture agent ideas** with the `agent-idea-capture` skill: any manual, slow or judgment-heavy work Dana or the source describes becomes a candidate agent, logged in `agent-ideas.md` and listed in the note's "Agent ideas" section. Skip it if nothing qualifies.
 6. **Commit** with the message `Research: <Topic> (<YYYY-MM-DD>)`.
 
-7. **Reply** with: Dana's take as written (so she can correct it), the teachable moments, any numbers you dropped for lack of a source, and any agent ideas you logged. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it.
+7. **Reply** with: Dana's take as written (so she can correct it), the teachable moments, any numbers you dropped for lack of a source, and any agent ideas you logged. If the note is marked `done`, offer to make a video from it with the **video-producer** agent (Little-Panda-Studio).
 
 ## Example
 Brief: *"Custom AI chips: hyperscalers designing their own silicon…"* Dana's take: *"didn't realize google's been doing TPUs for 10 years, makes nvidia's lead feel less permanent. people think chips are only nvidia."*

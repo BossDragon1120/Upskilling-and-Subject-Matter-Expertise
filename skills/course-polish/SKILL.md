@@ -1,6 +1,6 @@
 ---
 name: course-polish
-description: Use whenever Dana shares notes, a dictation, a transcript excerpt or screenshots from a course, class, lecture, workshop or online module (DeepLearning.AI, Coursera, a YouTube course, a certification), even if she only says "here are my notes from module 3". Turns them into a clean module note in the Learn-and-Reflect repo, adds new terms to the glossary, updates the course index, and drafts teachable moments for TikTok.
+description: Use whenever Dana shares notes, a dictation, a transcript excerpt or screenshots from a course, class, lecture, workshop or online module (DeepLearning.AI, Coursera, a YouTube course, a certification), even if she only says "here are my notes from module 3". Turns them into a clean module note in the Field-Notes repo, adds new terms to the glossary, updates the course index, and drafts teachable moments for TikTok.
 ---
 
 # Course Polish
@@ -23,7 +23,7 @@ The note is Dana's understanding of the course, not a copy of it. That matters f
 
 3. **Write the note** at `courses/<course>/NN-<module-slug>.md` from `templates/module-notes.md`, keeping its header exactly:
    - `type: course-module`, `subject` from the course topic (`ai | tech | business | m&a`), `course: <folder>`, `source` with the course name and link, `date` = today, `video: none`.
-   - `status: draft` unless Dana says the note is done. The topic-picker agent only reads notes marked `done`, so marking one done is her call.
+   - `status: draft` unless Dana says the note is done. Only notes marked `done` become videos, so marking one done is her call.
    - **Key ideas:** 3–7 bullets, one idea each, in plain language.
    - **In my own words:** a short explanation, as if to a smart friend, built only from what's in the notes. Fix speech-to-text errors and cut repetition, but don't add facts, examples or opinions Dana didn't give. If a gap makes the explanation shaky, say so in "Questions I still have" rather than filling it in.
    - **Teachable moments:** 1–3 bullets, each one idea that could carry a 60–90 second video, written as `**Hook:** … — **Idea:** …`. A rough hook is fine here; the `tiktok-hook` skill sharpens it later.
@@ -38,7 +38,7 @@ The note is Dana's understanding of the course, not a copy of it. That matters f
 6. **Capture agent ideas** with the `agent-idea-capture` skill: any manual, slow or judgment-heavy work Dana or the source describes becomes a candidate agent, logged in `agent-ideas.md` and listed in the note's "Agent ideas" section. Skip it if nothing qualifies.
 7. **Commit** with the message `Course: <Course name> M<NN> <module title>`.
 
-8. **Reply** with: the "In my own words" paragraph, the teachable moments, any questions or possible errors you flagged, the glossary terms you added, and any agent ideas you logged. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it to shortlist video ideas with hooks.
+8. **Reply** with: the "In my own words" paragraph, the teachable moments, any questions or possible errors you flagged, the glossary terms you added, and any agent ideas you logged. If the note is marked `done`, offer to make a video from it with the **video-producer** agent (Little-Panda-Studio), starting with hook options.
 
 ## Example
 
