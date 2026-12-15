@@ -1,6 +1,6 @@
 ---
 name: podcast-polish
-description: Use when the user shares a dictated reflection on a podcast episode, usually M&A Science and usually raw Wispr Flow text. Turns it into an episode note in the Learn-and-Reflect repo, adds agent ideas to the backlog, and updates threads and the listening log.
+description: Use when the user shares a dictated reflection on a podcast episode, usually M&A Science and usually raw Wispr Flow text. Turns it into an episode note in the Field-Notes repo, adds agent ideas to the backlog, and updates threads and the listening log.
 ---
 
 # Podcast Polish
@@ -20,4 +20,4 @@ Turn a quick spoken reflection on a podcast episode into an episode note, and ca
 4. **Update threads.** Add a dated entry to each related `threads/<theme>.md`, never rewriting earlier entries.
 5. **Update `listening-log.md`.**
 6. **Commit** with the message `Podcast: <Episode title> (<date>)`.
-7. **Reply** with the agent ideas you added and the threads you touched. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it to shortlist video ideas with hooks.
+7. **Reply** with the agent ideas you added and the threads you touched. If the note is marked `done`, offer to make a video from it with the **video-producer** agent (Little-Panda-Studio), starting with hook options.

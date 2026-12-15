@@ -1,6 +1,6 @@
 ---
 name: book-polish
-description: Use when the user shares a dictated book reflection, usually raw Wispr Flow text, to turn it into a reflection in the Learn-and-Reflect repo, update its idea threads and the reading log.
+description: Use when the user shares a dictated book reflection, usually raw Wispr Flow text, to turn it into a reflection in the Field-Notes repo, update its idea threads and the reading log.
 ---
 
 # Book Polish
@@ -24,7 +24,7 @@ Turn a raw, spoken reflection on a book into a written reflection, and record ho
 5. **Update `reading-log.md`.** Add or update the book's row.
 6. **Capture agent ideas** with the `agent-idea-capture` skill: any manual, slow or judgment-heavy work Dana or the source describes becomes a candidate agent, logged in `agent-ideas.md` and listed in the note's "Agent ideas" section. Skip it if nothing qualifies.
 7. **Commit** with the message `Reflection: <Book Title> (<YYYY-MM>)`.
-8. **Reply** with the reflection's "What changed in my thinking" section, the threads you updated, any agent ideas you logged, and a question if anything in the dictation was ambiguous. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it to shortlist video ideas with hooks.
+8. **Reply** with the reflection's "What changed in my thinking" section, the threads you updated, any agent ideas you logged, and a question if anything in the dictation was ambiguous. If the note is marked `done`, offer to make a video from it with the **video-producer** agent (Little-Panda-Studio), starting with hook options.
 
 ## Rules
 - Never put words in the user's mouth. If something is unclear, flag it; don't fill in the gap.

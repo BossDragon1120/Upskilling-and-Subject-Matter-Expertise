@@ -1,6 +1,6 @@
 ---
 name: meetup-polish
-description: Use whenever Dana shares notes or a dictation from a meetup, talk, panel, conference session, workshop or community event (Meetup.com, Luma, Eventbrite, a run club with talks), even if she just says "notes from last night's event". Turns them into a clean meetup note in the Learn-and-Reflect repo with verified event details, keeps people's private details out, and drafts teachable moments for TikTok.
+description: Use whenever Dana shares notes or a dictation from a meetup, talk, panel, conference session, workshop or community event (Meetup.com, Luma, Eventbrite, a run club with talks), even if she just says "notes from last night's event". Turns them into a clean meetup note in the Field-Notes repo with verified event details, keeps people's private details out, and drafts teachable moments for TikTok.
 ---
 
 # Meetup Polish
@@ -31,7 +31,7 @@ Meetup notes are the most likely notes to leak something they shouldn't. People 
 4. **Capture agent ideas** with the `agent-idea-capture` skill: any manual, slow or judgment-heavy work Dana or the source describes becomes a candidate agent, logged in `agent-ideas.md` and listed in the note's "Agent ideas" section. Skip it if nothing qualifies.
 5. **Commit** with the message `Meetup: <Event name> (<YYYY-MM-DD>)`.
 
-6. **Reply** with: the key ideas, the teachable moments, anything you left out for privacy (say what kind of detail, not the detail), any facts you couldn't verify, and any agent ideas you logged. If the note is marked `done`, offer to run the **topic-picker** agent (Little-Panda-Studio) on it.
+6. **Reply** with: the key ideas, the teachable moments, anything you left out for privacy (say what kind of detail, not the detail), any facts you couldn't verify, and any agent ideas you logged. If the note is marked `done`, offer to make a video from it with the **video-producer** agent (Little-Panda-Studio).
 
 ## What stays out, and why
 | Leave out | Because |

@@ -7,4 +7,4 @@
 - **Raw stays raw.** The original notes are kept, collapsed, at the bottom of each note.
 - **Gaps get flagged, not filled.** Anything unclear or possibly wrong goes under "Questions I still have".
 - **Terms become glossary entries**, linked back to the module where I learned them.
-- **Ends with teachable moments**, which the [topic-picker](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/topic-picker.md) agent turns into video ideas with hooks.
+- **Ends with teachable moments**, which become video ideas for [Little Panda Studio](https://github.com/BossDragon1120/Little-Panda-Studio).
